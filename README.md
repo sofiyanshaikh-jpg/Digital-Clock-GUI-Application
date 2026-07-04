@@ -50,8 +50,6 @@ python digital_clock.py
 
 ## Screenshot
 
-Add a screenshot of the application inside the `screenshots` folder and update the image path below.
-
 ```markdown
 ![Digital Clock](screenshots/digital_clock.png)
 ```
