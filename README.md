@@ -28,32 +28,6 @@ Digital-Clock-GUI-Application/
 │── screenshots/
 ```
 
-## Installation
-
-1. Clone the repository.
-
-```bash
-git clone https://github.com/your-username/Digital-Clock-GUI-Application.git
-```
-
-2. Open the project folder.
-
-```bash
-cd Digital-Clock-GUI-Application
-```
-
-3. Run the application.
-
-```bash
-python digital_clock.py
-```
-
-## Screenshot
-
-```markdown
-![Digital Clock](screenshots/digital_clock.png)
-```
-
 ## What I Learned
 
 Through this project, I gained practical experience in:
@@ -63,12 +37,6 @@ Through this project, I gained practical experience in:
 - Using event-driven programming
 - Creating simple and responsive graphical user interfaces
 
-## Future Improvements
-
-- Add alarm functionality
-- Support multiple time zones
-- Add dark and light themes
-- Allow users to customize fonts and colors
 
 ## License
 
