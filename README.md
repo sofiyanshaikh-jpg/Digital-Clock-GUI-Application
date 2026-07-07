@@ -38,6 +38,3 @@ Through this project, I gained practical experience in:
 - Creating simple and responsive graphical user interfaces
 
 
-## License
-
-This project is open source and available under the MIT License.
